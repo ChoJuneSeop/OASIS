@@ -1,6 +1,6 @@
 # OASIS — Patent and License Notice
 
-> **Short version:** OASIS is **patent pending** (Republic of Korea, filed **2026-09-06**). Concepts and validation results are shared for research, reading and evaluation. **No patent license is granted.** Commercial use requires prior written permission.
+> **Short version:** OASIS is **patent pending** (Republic of Korea, filed **2026-09-04**). Concepts and validation results are shared for research, reading and evaluation. **No patent license is granted.** Commercial use requires prior written permission.
 
 **Contents**
 1. Patent status
@@ -18,7 +18,7 @@
 - **Title (as filed):**
   - Korean: 관계과정 기반 판단참여 및 가능성 재구성을 수행하는 도메인 비종속형 적응 의사결정 시스템 및 방법
   - English: *Domain-Independent Adaptive Decision-Making System and Method for Relation-Process-Based Participation and Possibility Reconfiguration*
-- **Filing:** a national patent application was filed directly in the **Republic of Korea on 2026-09-06** (priority date 2026-09-06). The application is **pending** — “Patent Pending”.
+- **Filing:** a national patent application was filed directly in the **Republic of Korea on 2026-09-04** (priority date 2026-09-04). The application is **pending** — “Patent Pending”.
 - **Not published here:** the application number, the applicant and inventor personal details and addresses, the filing particulars, and the claim-by-claim text of the application. Those are intentionally omitted from this repository.
 - Any foreign filing (e.g., PCT) strategy is not disclosed and is subject to separate decisions.
 - This document is a public notice, not a legal opinion. Whether and how any particular use falls within the pending or granted claims is a legal question for the user's own counsel.
@@ -45,7 +45,7 @@
 | Conceptual application domains (vehicle, robot, manufacturing equipment, logistics, network/information system) | ✅ Yes | Generic examples |
 | Experience / relation-process record representations | ✅ Yes | Illustrative field structures; equivalents allowed |
 | Validation results, preserved failures, domain-level result table, per-run tables in the reproduction package | ✅ Yes | Synthetic and public-data scope only |
-| Patent-pending status and filing date (2026-09-06) | ✅ Yes | No application number or personal details |
+| Patent-pending status and filing date (2026-09-04) | ✅ Yes | No application number or personal details |
 | Claim-by-claim text of the pending application | ❌ No | Only a conceptual summary is public |
 | Core implementation source code | ❌ No | Held pending confirmation of patent protection |
 | Implementation-level specifics: exact scoring functions and their parameters, numeric thresholds, update rates, scheduling rules | ❌ No | Withheld pending confirmation of patent protection |
@@ -83,9 +83,9 @@
 
 ## 7. 한국어 요약
 
-- **특허 상태:** OASIS는 대한민국에 **2026-09-06** 직접 특허출원한 **출원 중(Patent Pending)** 기술입니다. 출원번호·출원인·발명자 개인정보·청구범위 원문은 공개하지 않습니다.
+- **특허 상태:** OASIS는 대한민국에 **2026-09-04** 직접 특허출원한 **출원 중(Patent Pending)** 기술입니다. 출원번호·출원인·발명자 개인정보·청구범위 원문은 공개하지 않습니다.
 - **라이선스 경계 — 특허 실시권 미부여(No Patent License Granted):** 이 저장소의 문서(아키텍처 설명, 벤치마크 요약, 논문 요약, 재현 패키지)는 **연구·열람·교육·평가/리뷰 목적**으로만 공개됩니다. 특허 실시권은 명시적·묵시적으로 부여되지 않으며, 특허 실시권을 자동으로 부여하는 오픈소스 라이선스를 적용하지 않습니다. 모든 특허권은 유보됩니다.
 - **상업적 이용**(제품 개발, 상용 파일럿·배포, 상용 라이선스)은 **사전 서면 허가**가 필요합니다.
-- **공개 범위:** 6축 구조, 3상태 분리 모델, 판단 사이클 (a)~(g), 개념 수준 의사코드, 도메인 비종속 어댑터, 개념적 적용 도메인 예시, 경험·관계과정 레코드 표현, 검증 수치와 보존된 실패, 출원일(2026-09-06) 고지 → 공개. 청구항 원문, 코어 구현 코드, 구현 수준의 구체 산식·모수·수치 임계값·갱신·스케줄 규칙, 출원 후 개량의 내부 메커니즘, 출원인 개인정보 → 비공개.
+- **공개 범위:** 6축 구조, 3상태 분리 모델, 판단 사이클 (a)~(g), 개념 수준 의사코드, 도메인 비종속 어댑터, 개념적 적용 도메인 예시, 경험·관계과정 레코드 표현, 검증 수치와 보존된 실패, 출원일(2026-09-04) 고지 → 공개. 청구항 원문, 코어 구현 코드, 구현 수준의 구체 산식·모수·수치 임계값·갱신·스케줄 규칙, 출원 후 개량의 내부 메커니즘, 출원인 개인정보 → 비공개.
 - **문의:** 연구·학술 협업 및 라이선스 문의는 **khai0330@gmail.com** 또는 GitHub Issues.
 - **면책:** 본 문서는 법률 자문이 아니며, 검증 결과는 합성·공개 자료 범위로 현장 검증이 아닙니다.

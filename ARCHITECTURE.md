@@ -2,7 +2,7 @@
 
 ### Relation-Process-Driven Participation and Possibility Reconstruction — a Domain-Independent Adaptive Decision Architecture
 
-> **Patent pending.** A patent application covering this architecture was filed in the Republic of Korea on **2026-09-06**. No patent license is granted. See [PATENT_AND_LICENSE.md](PATENT_AND_LICENSE.md).
+> **Patent pending.** A patent application covering this architecture was filed in the Republic of Korea on **2026-09-04**. No patent license is granted. See [PATENT_AND_LICENSE.md](PATENT_AND_LICENSE.md).
 >
 > **Scope of this document.** This is a conceptual description of the architecture disclosed in the filed application, plus material already published in this repository. It deliberately omits implementation-level specifics (see §13). It is written for professors, researchers and reviewers who want to understand OASIS in one sitting.
 
