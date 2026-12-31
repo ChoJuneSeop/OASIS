@@ -1,0 +1,42 @@
+{
+ "package": "OASIS paper reproduction package",
+ "date": "2026-12-31",
+ "scope": "synthetic/public data; field-unverified",
+ "seeds": {
+  "original_split": 42,
+  "newsplit": [
+   101,
+   202,
+   303,
+   404,
+   505
+  ],
+  "synthetic_ablation": "1000..1019"
+ },
+ "success_criterion": "held-out test rate > base rate and support >= 10",
+ "chunk": 300,
+ "public": [
+  "paper",
+  "domain table",
+  "ablation/newsplit results JSON",
+  "protocol",
+  "failure records"
+ ],
+ "nonpublic": [
+  "core code",
+  "probe numeric criteria",
+  "gate operation details",
+  "structure-change signal form",
+  "token registration discipline details",
+  "cumulative-statistics blend weights/decay"
+ ],
+ "files": {
+  "files/OASIS-논문-초안-2026-12-30.md": "11cf06a8d7c2b2a680f01792348313add670df08370671fb6ab83b4b52b7d8b9",
+  "files/repro-package/README.md": "98941adfb82d9de65fa0f3702d630fe7eb61ee6db7ffb1ff1a14f40015a6e767",
+  "files/repro-package/OASIS-논문-부록-도메인별결과표-2026-12-31.md": "e6750e4e0e9406cc2ed1a47b834047c55859a9d540a405b0a1bd933031ed1b64",
+  "files/repro-package/domains_final_ablation_newsplit_2026-12-31.json": "7721eef78cde2e7993881416a1cd7f2abc6a3b7bd2d7d6d7e05e7ae62a87e538",
+  "hidden_files/domains_final_ablation_newsplit_2026-12-31.py": "897e16f40b62a680491b72387eda8570c94b8977b9726a2ecd72c086184b088c",
+  "hidden_files/domains_final_synthetic_ablation_2026-12-31.py": "e17b17d4a42300ef448ffdd311b272ba66ef1976e410e5b8216bab011c7c8e73",
+  "hidden_files/oasis_core.py": "01662372347e3cf42800fff4a5dbd2721c0876d4488a09f80d83291643e161ea"
+ }
+}
