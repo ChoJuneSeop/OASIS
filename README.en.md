@@ -4,6 +4,13 @@
 
 A self-developing AI research project that discovers relational structures from completed experiences, conditionally transfers them to unseen similar situations, and reuses discovered structures as units for further discovery.
 
+## Documents
+- [ARCHITECTURE.md](ARCHITECTURE.md) — six-axis architecture, three-state separation model, judgment cycle (a)–(g), domain-independent adapter, and conceptual pseudocode (English body + Korean summary)
+- [BENCHMARK_SUMMARY.md](BENCHMARK_SUMMARY.md) — 112-domain validation, 5-seed re-split, baseline comparison, synthetic structure change, real-drift comparison on three streams, and honest limitations (English body + Korean summary)
+- [PATENT_AND_LICENSE.md](PATENT_AND_LICENSE.md) — patent-pending notice, disclosure scope, and license boundary (no patent license granted)
+- [repro-package/](repro-package/) — reproduction package (public-scope README, manifest, domain-level results table, ablation and re-split results)
+- [PAPER.md](PAPER.md) — paper summary
+
 ## Concept
 - Deploys with basic knowledge (`condition tokens`) and develops through field experience.
 - Its core, the **Inyeon Field**, generates relation candidates from completed experiences, separates **relation existence** from **judgment participation**, and reconstructs the candidate space whenever participation states change.
@@ -30,3 +37,5 @@ Domain proposals, shadow-mode field collaboration, and licensing inquiries are w
 
 ## Disclosure Scope & Patent Notice
 Concept and validation results are public. Detailed core code and specific hyperparameters will be disclosed after patent protection (patent application pending) is confirmed.
+
+For the full public/private scope table and the license boundary (no patent license granted; commercial use requires prior written permission), see [PATENT_AND_LICENSE.md](PATENT_AND_LICENSE.md).

@@ -21,7 +21,7 @@ OASIS proposes the **Inyeon Field**, a core that generates relation candidates f
 
 ## Disclosure & Patent Status
 
-Concept, pseudocode-level architecture, and validation results (including preserved failures) are public. Core implementation details and exact internal parameters remain private pending patent protection confirmation (domestic patent application filed 2026-09-04).
+Concept, pseudocode-level architecture, and validation results (including preserved failures) are public. Core implementation details and exact internal parameters remain private pending patent protection confirmation (domestic patent application filed 2026-09-06).
 
 ## Status
 
